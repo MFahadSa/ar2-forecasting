@@ -1,0 +1,6 @@
+__pycache__/
+*.json
+figs/
+*.aux
+*.log
+*.out
