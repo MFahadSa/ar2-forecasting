@@ -14,7 +14,6 @@ x_t = 0.5 x_{t-1} + 0.3 x_{t-2} + e_t,  e_t ~ IID N(0, 1)
 
 | Path | What it is |
 | --- | --- |
-| `report.tex` | LaTeX report (Aalto template). Needs the logo `image-removebg-preview.png` next to it to compile. |
 | `report.pdf` | Compiled report |
 | `code/ar2_assignment.py` | Parts 1–4: simulate, fit, forecast, prediction intervals (seed 2026) |
 | `code/experiments.py` | Part 5: stress tests, 2,000 Monte Carlo repetitions each (seed 7) |
